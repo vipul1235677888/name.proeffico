@@ -2,7 +2,7 @@
                 <h1>Vipul Bhardwaj</h1>
                 <h5>Aspiring Devops at Proeffico solutions</h5>
                 <div>
-                    <img src="../pics/aron2.png" alt="aaron zeinali, aron zeinail, zeinali, aron, aaron">
+                    <img src="../pics/aron2.png" alt="BRAHMAN">
                 </div>
                 <br>
                 <p style="text-align: center">Keep in touch</p>
