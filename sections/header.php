@@ -1,5 +1,5 @@
 <div class="personal">
-                <h1>Vipul Bhardwaj</h1>
+                <h1>Akanksha </h1>
                 <h5>Aspiring Devops at Proeffico solutions</h5>
                 <div>
                     <img src="../pics/vipul.jpg" alt="BRAHMAN">
