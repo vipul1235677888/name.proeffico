@@ -1,0 +1,6 @@
+.git
+.env
+.gitignore
+deploy.sh
+README.md
+*.log
