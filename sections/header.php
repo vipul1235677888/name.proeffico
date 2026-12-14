@@ -1,6 +1,6 @@
 <div class="personal">
-                <h1>Aaron Zeinali</h1>
-                <h5>Software Engineer & Full stack web developer</h5>
+                <h1>Vipul Bhardwaj</h1>
+                <h5>Aspiring Devops at Proeffico solutions</h5>
                 <div>
                     <img src="../pics/aron2.png" alt="aaron zeinali, aron zeinail, zeinali, aron, aaron">
                 </div>
