@@ -5,7 +5,7 @@ set -Eeuo pipefail
 
 PROJECT_DIR="/var/www/name.proeffico"
 BRANCH="main"
-APP_URL="http://127.0.0.1:8080"
+APP_URL="http://127.0.0.1:8083"
 MAX_RETRIES=30
 
 echo "===================================="

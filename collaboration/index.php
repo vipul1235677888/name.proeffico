@@ -1,8 +1,19 @@
-<?php 
-include '../connection/index.php';
-session_start();
+<?php
+
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
+require_once __DIR__ . '/../connection/index.php';
+
 $istouch = isset($_SESSION['loged']);
 $loged = isset($_SESSION['reqular_user_loged']);
+
+if (!$loged) {
+    header('Location: ../Login');
+    exit;
+}
+
 $select = $conn->prepare("SELECT * FROM news ORDER BY `id` DESC");
 $select->execute();
 $news = $select->fetchAll(PDO::FETCH_ASSOC);

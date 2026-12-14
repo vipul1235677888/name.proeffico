@@ -1,8 +1,12 @@
-<?php 
-include '../connection/index.php';
-session_start();
-$istouch = isset($_SESSION['loged']);
+<?php
 
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
+require_once __DIR__ . '/../connection/index.php';
+
+$istouch = isset($_SESSION['loged']);
 function clean($input) {
     $search = array(
       '@<script[^>]*?>.*?</script>@si',   // Javascript tag

@@ -1,4 +1,3 @@
-
 <?php
 
 $servername = getenv('DB_HOST') ?: '127.0.0.1';
@@ -22,4 +21,3 @@ try {
     http_response_code(500);
     exit("Database connection failed.");
 }
-?>
